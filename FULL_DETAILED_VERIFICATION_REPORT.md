@@ -1,6 +1,6 @@
 # Comprehensive Project Verification Report
 **Project:** TopologicalEntropicPeriodicTable (4T-KUT Universe Theory)
-**Generated:** 2026-12-06 06:36:21
+**Generated:** 2026-12-07 03:28:28
 **Prover Kernel:** Lean 4.35.0 (Mathlib4)
 
 ## Module Summary
@@ -40,10 +40,11 @@
 | `TENSOR_BEDROCK_FLOORS.lean` | 15 | 30 | 0 | 0 | ✅ Verified |
 | `Topological_Electrodynamics.lean` | 39 | 47 | 0 | 0 | ✅ Verified |
 | `Topological_Wave_Vortex.lean` | 32 | 65 | 0 | 0 | ✅ Verified |
+| `Topologically_Electrodynamic_Alpha.lean` | 52 | 59 | 0 | 0 | ✅ Verified |
 | `Universe.lean` | 7 | 9 | 0 | 0 | ✅ Verified |
 | `VOXEL_PHASE_LATTICE.lean` | 6 | 13 | 0 | 0 | ✅ Verified |
 | `YANG_MILLS.lean` | 7 | 6 | 0 | 0 | ✅ Verified |
-| **TOTALS** | **443** | **843** | **0** | **0** | **✅ 100% SOUND** |
+| **TOTALS** | **495** | **902** | **0** | **0** | **✅ 100% SOUND** |
 
 ## Itemized Declarations by Module
 
@@ -1449,6 +1450,122 @@
   - `def darkMatterFraction`
   - `def darkEnergyFraction`
   - `def visibleMatterFraction`
+
+### `Topologically_Electrodynamic_Alpha.lean`
+- **Status:** ✅ Verified (0 sorry)
+- **Verified Theorems (52):**
+  - `theorem sommerfeld_length_hierarchy`
+  - `theorem born_infeld_zero_field`
+  - `theorem born_infeld_electrostatic_bounds`
+  - `theorem born_infeld_weak_field_envelope`
+  - `theorem wyler_forms_equiv`
+  - `theorem validate_wyler_inv_alpha_bounds`
+  - `theorem robertson_gilmore_scaling_failure`
+  - `theorem audit_legacy_cairo_codata2022_deficit`
+  - `theorem audit_base_modulated_poly_canonical_eps`
+  - `theorem audit_master_topological_eq_canonical_deficit`
+  - `theorem radial_scaling_unit_radius_vs_diameter`
+  - `theorem qed_zero_momentum_vanishing_screening`
+  - `theorem even_subalgebra_mul_closed`
+  - `theorem unit_spin_trivector_squares_neg_one`
+  - `theorem expSpinTrivector_add`
+  - `theorem real_composite_iTurn_eval`
+  - `theorem equipartition_turning_curvature`
+  - `theorem hobart_derrick_no_go_3D`
+  - `theorem derrick_evasion_virial_equilibrium`
+  - `theorem lepton_12_is_unknot_vs_hadron_32`
+  - `theorem circular_photon_null_energy_momentum`
+  - `theorem circular_photon_solves_D4_plusZ`
+  - `theorem circular_photon_solves_D4_minusZ`
+  - `theorem schwinger_anomaly_kut_bounds`
+  - `theorem williamson_uniform_sphere_charge_sq`
+  - `theorem williamson_alpha_min_inv_exact`
+  - `theorem validate_alpha_min_inv_bounds`
+  - `theorem profile_concentration_lowers_alpha_inv`
+  - `theorem continuum_core_collapse_divergence`
+  - `theorem finSum_zero`
+  - `theorem finSum_add`
+  - `theorem finSum_neg`
+  - `theorem finSum_smul`
+  - `theorem finSum_comm`
+  - `theorem dec_codiff_nilpotent`
+  - `theorem dec_ward_current_conservation`
+  - `theorem dec_diracKaehler_squared`
+  - `theorem pentagon_dd01_zero`
+  - `theorem validate_cairo_unit_cell_area_bounds`
+  - `theorem cairo_shear_identity_and_bounds`
+  - `theorem validate_cairo_uv_and_impedance_scales`
+  - `theorem zfpd3_recovers_si_and_williamson_bound`
+  - `theorem augmented_lagrangian_penalty_independence`
+  - `theorem rg_uv_lattice_attenuation`
+  - `theorem collider_pointlike_scale_hierarchy`
+  - `theorem qed_running_at_threshold`
+  - `theorem qed_running_increases_above_threshold`
+  - `theorem no_landau_pole_below_nyquist`
+  - `theorem ash_density_lorentz_invariance`
+  - `theorem uniform_planck_grid_cells_exceed_1e69`
+  - `theorem dynamical_model_beats_per_constant_fit`
+  - `theorem bayes_decision_partition`
+- **Formal Definitions (59):**
+  - `def alpha_obs_inv_2022`
+  - `def sigma_alpha_2022`
+  - `def sommerfeldAlpha`
+  - `def classicalElectronRadius`
+  - `def reducedComptonWavelength`
+  - `def bohrRadius`
+  - `def bornInfeldLagrangian`
+  - `def wylerInvAlpha`
+  - `def wylerInvAlphaSO52`
+  - `def robertsonGilmoreScaled`
+  - `def baseModulatedPoly`
+  - `def masterTopologicalEq`
+  - `def radialScalingPoly`
+  - `def onShellQEDCoupling`
+  - `def IsEvenClifford16`
+  - `def spinTrivector`
+  - `def expSpinTrivector`
+  - `def realCompositeITurn`
+  - `def pVotTurningCurvature`
+  - `def scalarRescaledEnergy`
+  - `def scalarDerrickSlopeAtOne`
+  - `def multivectorRescaledEnergy`
+  - `def mvDerrickFirstDeriv`
+  - `def mvDerrickSecondDeriv`
+  - `def torusCrossingNumber`
+  - `def circularPhotonPlusZ`
+  - `def circularPhotonMinusZ`
+  - `def uniformSphereElectricEnergyDensity`
+  - `def uniformSphereElectricFieldSq`
+  - `def uniformSphereChargeSq`
+  - `def williamsonAlphaMinInv`
+  - `def finSum`
+  - `def decApply`
+  - `def decCodiff`
+  - `def DEC4Complex`
+  - `def DEC4Complex`
+  - `def DEC4Complex`
+  - `def DEC4Complex`
+  - `def DEC4Complex`
+  - `def DEC4Complex`
+  - `def pentagonD0`
+  - `def pentagonD1`
+  - `def pentagonCairoDEC`
+  - `def cairoUnitCellArea_calc`
+  - `def cairoShear`
+  - `def cairoNyquistCutoff`
+  - `def cairoEventPointVolume`
+  - `def cairoVacuumImpedance`
+  - `def zfpd3VariationalAlphaInv`
+  - `def augmentedLagrangianFEM`
+  - `def lepElectronRadiusLimit`
+  - `def qedRunningAlpha`
+  - `def lorentzInvariantAshDensity`
+  - `def mdlTotal`
+  - `def bicScore`
+  - `def passesGate0Flux`
+  - `def mollerAsymmetryFalsificationCutoff`
+  - `def vacuumDeflectionFalsificationCutoff`
+  - `def classifyBayesEvidence`
 
 ### `Universe.lean`
 - **Status:** ✅ Verified (0 sorry)
